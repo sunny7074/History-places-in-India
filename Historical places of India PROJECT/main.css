@@ -1,0 +1,114 @@
+*{
+    box-sizing:border-box;
+    padding:0;
+    margin:0;
+
+}
+body{
+    background-color:darkolivegreen;
+}
+.container{
+    display:flex;
+    justify-content: center;
+    flex-wrap:  nowrap;
+
+}
+.card{
+    background:rgb(125, 36, 36);
+    width:300px;
+    height:500px;
+    margin:10px;
+    border-radius: 15px 15px 0 0;
+    display :inline-table;
+}
+.card-image{
+    background-color: aqua;
+    height: 200px;
+    margin-bottom: 15px;
+    background-size: cover;
+}
+.pic-1{
+    background-image: url('redfort.jpeg');
+}
+.pic-2{
+    background-image: url('tajmahal.jpeg');
+}
+.pic-3{
+    background-image: url('charminar.jpeg');
+}
+.pic-4{
+    background-image: url('suntemple.jpeg');
+}
+.pic-5{
+    background-image: url('agra.jpg');
+}
+.pic-6{
+    background-image: url('QUTABMINAR.jpeg');
+}
+.pic-7{
+    background-image: url('FATE.jpeg');
+}
+.pic-8{
+    background-image: url('JAWA.jpeg');
+}
+.pic-9{
+    background-image: url('victorial.jpeg');
+}
+.pic-10{
+    background-image: url('hum.jpeg');
+}
+.pic-11{
+    background-image: url('KAJU.jpeg');
+}
+.pic-12{
+    background-image: url('AMBER.jpeg');
+}
+.pic-13{
+    background-image: url('GATE.jpeg');
+}
+.pic-14{
+    background-image: url('MEENA.jpeg');
+}
+.pic-15{
+    background-image: url('GOLD.jpeg');
+}
+.pic-16{
+    background-image: url('ELE.jpeg');
+}
+.pic-17{
+    background-image: url('MEHA.jpeg');
+}
+.pic-18{
+    background-image: url('RAMP.jpeg');
+}
+.pic-19{
+    background-image: url('HAMPI.jpeg');
+}
+.pic-20{
+    background-image: url('MYS.jpeg');
+}
+.pic-21{
+    background-image: url('WRNGL.jpeg');
+}
+
+.card h2{
+    padding :10px;
+}
+.card p{
+    padding:10px;
+}
+.card a{
+    background-color: aqua;
+    color:white;
+    padding: 15px 20px;
+    display: block;
+    text-align: center;
+    margin:20px 50px;
+    text-decoration: none;
+}
+.card:hover{
+    background-color: black;
+    color:white;
+    cursor: pointer;
+    transform: all is ease;
+}
